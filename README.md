@@ -12,6 +12,7 @@ Repositório com exercícios, notebooks e planilhas desenvolvidos durante a form
 | `03_covariancia_e_correlacao.ipynb` | Python (Colab) | Relação entre variáveis numéricas com covariância e correlação |
 | `Desafio3_Excel_Modelo 3.xlsx` | Excel | Tratamento de base, tabelas dinâmicas, KPIs e dashboard de atendimento ao cliente |
 | `Diogo_Rabelo_Excel_Projeto_Avaliacao10.xlsx` | Excel | Projeto avaliativo com fórmulas, análises e estruturação de relatório |
+| `SQL-05_Lab_SQL_1_Arquivo_Unico_PT.sql` | SQL | Laboratório de SQL / Avaliação prática de SQL: resolução de consultas para manipulação de dados |
 
 ## Observações gerais
 
